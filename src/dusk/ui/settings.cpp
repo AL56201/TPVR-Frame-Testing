@@ -1421,7 +1421,9 @@ SettingsWindow::SettingsWindow(bool prelaunch) : mPrelaunch(prelaunch) {
                               "button (or click the right stick) together for 1 second.");
                 pane.add_text("Steam Frame uses a standard gamepad layout instead: A/B/X/Y and the "
                               "D-pad as labelled, LT = L (target), RT = R (shield), RB = Z (Midna), "
-                              "Menu = Start, View = Dusklight menu. Grips are for gestures only. "
+                              "LB = previous menu tab, Menu = Start, View = Dusklight menu. "
+                              "Hold left stick click and RT for 1 second to toggle third person. "
+                              "Grips are for gestures only. "
                               "Every button can be rebound in SteamVR.");
             });
         // Gesture how-to. Longer than the pane, so in VR the right stick
